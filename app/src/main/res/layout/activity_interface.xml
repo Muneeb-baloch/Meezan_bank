@@ -1,0 +1,680 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    tools:context=".activity_interface">
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:background="@color/Meezan_bank_blue_color"
+        android:gravity="center_vertical"
+        android:paddingLeft="25sp"
+        android:text="@string/Meezan_bank"
+        android:textColor="@color/white"
+        android:textSize="@dimen/twenty_text_suze"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="0dp"
+        android:layout_height="155dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="20dp"
+        android:background="@drawable/rounded_corner_thing"
+        android:gravity="center_horizontal"
+        android:paddingTop="25sp"
+        android:text="@string/username_acc"
+        android:textColor="@color/black"
+        android:textSize="@dimen/twenty_text_suze"
+
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView4" />
+
+    <TextView
+        android:id="@+id/show_balance_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="65sp"
+        android:text="@string/show_balance"
+        android:textColor="@color/Meezan_bank_blue_color"
+        android:textSize="14sp"
+        android:textStyle="bold"
+
+        app:layout_constraintEnd_toEndOf="@+id/textView5"
+        app:layout_constraintStart_toStartOf="@+id/textView5"
+        app:layout_constraintTop_toTopOf="@+id/textView5" />
+
+    <TextView
+        android:id="@+id/branch_details"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="95sp"
+        android:text="@string/branch_details"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/textView5"
+        app:layout_constraintStart_toStartOf="@+id/textView5"
+        app:layout_constraintTop_toBottomOf="@+id/textView4" />
+
+    <TextView
+        android:id="@+id/branch_details2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:paddingTop="90sp"
+        android:text="@string/branch_location"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/textView5"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="@+id/textView5"
+        app:layout_constraintTop_toBottomOf="@+id/textView4" />
+
+    <TextView
+        android:id="@+id/share_account_no2"
+        android:layout_width="0dp"
+        android:layout_height="25dp"
+
+
+        android:layout_marginStart="1dp"
+        android:layout_marginEnd="20dp"
+        android:background="@drawable/rounded_corner_right"
+        android:gravity="center"
+        android:text="@string/view_statement"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="@+id/textView5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/share_account_no"
+        app:layout_constraintTop_toBottomOf="@+id/branch_details2"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <TextView
+        android:id="@+id/share_account_no"
+        android:layout_width="0dp"
+        android:layout_height="25dp"
+
+        android:layout_marginStart="20dp"
+
+
+        android:layout_marginEnd="1dp"
+        android:background="@drawable/rounded_corner_two"
+        android:gravity="center"
+        android:text="@string/Share_account_number"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="@+id/textView5"
+        app:layout_constraintEnd_toStartOf="@+id/share_account_no2"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/branch_details2"
+        app:layout_constraintVertical_bias="1.0" />
+
+<!--    <ScrollView-->
+<!--        android:layout_width="391dp"-->
+<!--        android:layout_height="422dp"-->
+<!--        android:layout_marginStart="20dp"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        android:layout_marginEnd="20dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="1.0"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/textView5"-->
+<!--        app:layout_constraintVertical_bias="0.0">-->
+
+
+<!--        &lt;!&ndash;        first view &ndash;&gt;-->
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent"-->
+<!--            android:orientation="vertical">-->
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:paddingLeft="50dp"-->
+<!--                android:paddingEnd="50dp">-->
+
+<!--                <LinearLayout-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="vertical">-->
+
+<!--                    <ImageView-->
+<!--                        android:id="@+id/imageView21"-->
+<!--                        android:layout_width="110dp"-->
+<!--                        android:layout_height="110dp"-->
+<!--                        android:paddingTop="10dp"-->
+<!--                        app:srcCompat="@drawable/fund_transfer" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/textView6"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:paddingLeft="10dp"-->
+<!--                        android:text="@string/Fund_transfer"-->
+<!--                        android:textColor="@color/white" />-->
+<!--                </LinearLayout>-->
+
+
+<!--                <Space-->
+<!--                    android:layout_width="0dp"-->
+<!--                    android:layout_height="0dp"-->
+<!--                    android:layout_weight="1" />-->
+
+<!--                <LinearLayout-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="vertical">-->
+
+<!--                    <ImageView-->
+<!--                        android:id="@+id/imageView22"-->
+<!--                        android:layout_width="110dp"-->
+<!--                        android:layout_height="110dp"-->
+
+<!--                        android:paddingTop="10dp"-->
+<!--                        app:srcCompat="@drawable/bill" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/billsandTopup"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:paddingLeft="10dp"-->
+<!--                        android:text="@string/Billsandtopup"-->
+<!--                        android:textColor="@color/white" />-->
+<!--                </LinearLayout>-->
+
+<!--            </LinearLayout>-->
+
+<!--            &lt;!&ndash;            first view end&ndash;&gt;-->
+
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content">-->
+
+<!--                <LinearLayout-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="vertical">-->
+
+<!--                    <ImageView-->
+<!--                        android:id="@+id/zakat_sadka_image"-->
+<!--                        android:layout_width="110dp"-->
+<!--                        android:layout_height="110dp"-->
+<!--                        android:paddingTop="10dp"-->
+<!--                        app:srcCompat="@drawable/zakkat_and_sadka" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/zakat_textview"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:paddingLeft="10dp"-->
+<!--                        android:text="@string/Fund_transfer"-->
+<!--                        android:textColor="@color/white" />-->
+<!--                </LinearLayout>-->
+
+
+<!--                <Space-->
+<!--                    android:layout_width="0dp"-->
+<!--                    android:layout_height="0dp"-->
+<!--                    android:layout_weight="1" />-->
+
+<!--                <LinearLayout-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="vertical">-->
+
+<!--                    <ImageView-->
+<!--                        android:id="@+id/zakat_image"-->
+<!--                        android:layout_width="110dp"-->
+<!--                        android:layout_height="110dp"-->
+
+<!--                        android:paddingTop="10dp"-->
+<!--                        app:srcCompat="@drawable/setting" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/setting_text_view"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:paddingLeft="10dp"-->
+<!--                        android:text="@string/Billsandtopup"-->
+<!--                        android:textColor="@color/white" />-->
+<!--                </LinearLayout>-->
+
+
+<!--                &lt;!&ndash;            first view end&ndash;&gt;-->
+
+
+<!--            </LinearLayout>-->
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content">-->
+
+<!--                <LinearLayout-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="vertical">-->
+
+<!--                    <ImageView-->
+<!--                        android:id="@+id/debitcard"-->
+<!--                        android:layout_width="110dp"-->
+<!--                        android:layout_height="110dp"-->
+<!--                        android:paddingTop="10dp"-->
+<!--                        app:srcCompat="@drawable/cards" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/rast_payments"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:paddingLeft="10dp"-->
+<!--                        android:text="@string/Fund_transfer"-->
+<!--                        android:textColor="@color/white" />-->
+<!--                </LinearLayout>-->
+
+
+<!--                <Space-->
+<!--                    android:layout_width="0dp"-->
+<!--                    android:layout_height="0dp"-->
+<!--                    android:layout_weight="1" />-->
+
+<!--                <LinearLayout-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="vertical">-->
+
+<!--                    <ImageView-->
+<!--                        android:id="@+id/rast_payment"-->
+<!--                        android:layout_width="110dp"-->
+<!--                        android:layout_height="110dp"-->
+
+<!--                        android:paddingTop="10dp"-->
+<!--                        app:srcCompat="@drawable/rast_payment" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/rast_payment_text"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:paddingLeft="10dp"-->
+<!--                        android:text="@string/Billsandtopup"-->
+<!--                        android:textColor="@color/white" />-->
+<!--                </LinearLayout>-->
+
+
+<!--                &lt;!&ndash;            first view end&ndash;&gt;-->
+
+
+<!--            </LinearLayout>-->
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content">-->
+
+<!--                <LinearLayout-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="vertical">-->
+
+<!--                    <ImageView-->
+<!--                        android:id="@+id/feed_back_image"-->
+<!--                        android:layout_width="110dp"-->
+<!--                        android:layout_height="110dp"-->
+<!--                        android:paddingTop="10dp"-->
+<!--                        app:srcCompat="@drawable/feed_back" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/feed_back"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:paddingLeft="10dp"-->
+<!--                        android:text="@string/Fund_transfer"-->
+<!--                        android:textColor="@color/white" />-->
+<!--                </LinearLayout>-->
+
+
+<!--            </LinearLayout>-->
+<!--        </LinearLayout>-->
+
+
+<!--    </ScrollView>-->
+
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="85dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView5">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp">
+
+            <!-- Row 1 - Fund Transfer -->
+            <ImageView
+                android:id="@+id/imageView21"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:src="@drawable/fund_transfer"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/textView6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/Fund_transfer"
+                android:textColor="@color/white"
+                app:layout_constraintStart_toStartOf="@id/imageView21"
+                app:layout_constraintTop_toBottomOf="@id/imageView21" />
+
+            <!-- Row 1 - Bills and Topup -->
+            <ImageView
+                android:id="@+id/imageView22"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:src="@drawable/bill"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/imageView21" />
+
+            <TextView
+                android:id="@+id/billsandTopup"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/Billsandtopup"
+                android:textColor="@color/white"
+                app:layout_constraintStart_toStartOf="@id/imageView22"
+                app:layout_constraintTop_toBottomOf="@id/imageView22" />
+
+            <!-- Row 2 - Zakat & Setting -->
+            <ImageView
+                android:id="@+id/zakat_sadka_image"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:layout_marginTop="24dp"
+                android:src="@drawable/zakkat_and_sadka"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/textView6" />
+
+            <TextView
+                android:id="@+id/zakat_textview"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/zakat_"
+                android:textColor="@color/white"
+                app:layout_constraintStart_toStartOf="@id/zakat_sadka_image"
+                app:layout_constraintTop_toBottomOf="@id/zakat_sadka_image" />
+
+            <ImageView
+                android:id="@+id/zakat_image"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:src="@drawable/setting"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/zakat_sadka_image" />
+
+            <TextView
+                android:id="@+id/setting_text_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/setting"
+                android:textColor="@color/white"
+                app:layout_constraintStart_toStartOf="@id/zakat_image"
+                app:layout_constraintTop_toBottomOf="@id/zakat_image" />
+
+            <!-- Row 3 - Cards & Rast Payment -->
+            <ImageView
+                android:id="@+id/debitcard"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:layout_marginTop="24dp"
+                android:src="@drawable/cards"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/zakat_textview" />
+
+            <TextView
+                android:id="@+id/rast_payments"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/Cards"
+                android:textColor="@color/white"
+                app:layout_constraintEnd_toEndOf="@+id/debitcard"
+                app:layout_constraintStart_toStartOf="@id/debitcard"
+                app:layout_constraintTop_toBottomOf="@id/debitcard" />
+
+            <ImageView
+                android:id="@+id/rast_payment"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:src="@drawable/rast_payment"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/debitcard" />
+
+            <TextView
+                android:id="@+id/rast_payment_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/raast_payments"
+                android:textColor="@color/white"
+                app:layout_constraintStart_toStartOf="@id/rast_payment"
+                app:layout_constraintTop_toBottomOf="@id/rast_payment" />
+
+            <!-- Row 4 - Feedback -->
+            <ImageView
+                android:id="@+id/feed_back_image"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:layout_marginTop="24dp"
+                android:src="@drawable/feed_back"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/rast_payments" />
+
+            <TextView
+                android:id="@+id/feed_back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/feed_back"
+                android:textColor="@color/white"
+                app:layout_constraintEnd_toEndOf="@+id/feed_back_image"
+                app:layout_constraintStart_toStartOf="@id/feed_back_image"
+                app:layout_constraintTop_toBottomOf="@id/feed_back_image" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+
+
+<!--    bottom-->
+    <!-- Background container (white rectangle behind icons) -->
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:background="@drawable/rectangle"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/face_id_iamge"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <!-- Product -->
+    <ImageView
+        android:id="@+id/imageView13"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/imageView14"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:srcCompat="@drawable/product" />
+
+    <TextView
+        android:id="@+id/textView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/product"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView13"
+        app:layout_constraintStart_toStartOf="@+id/imageView13"
+        app:layout_constraintEnd_toEndOf="@+id/imageView13" />
+
+    <!-- Whatsapp -->
+    <ImageView
+        android:id="@+id/imageView14"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toEndOf="@+id/imageView13"
+        app:layout_constraintEnd_toStartOf="@+id/imageView15"
+        app:srcCompat="@drawable/whatsapp" />
+
+    <TextView
+        android:id="@+id/textView9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Whatsapp_text"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView14"
+        app:layout_constraintStart_toStartOf="@+id/imageView14"
+        app:layout_constraintEnd_toEndOf="@+id/imageView14" />
+
+    <!-- Discount -->
+    <ImageView
+        android:id="@+id/imageView15"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toEndOf="@+id/imageView14"
+        app:layout_constraintEnd_toStartOf="@+id/imageView16"
+        app:srcCompat="@drawable/percentage" />
+
+    <TextView
+        android:id="@+id/textView10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Discount"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView15"
+        app:layout_constraintStart_toStartOf="@+id/imageView15"
+        app:layout_constraintEnd_toEndOf="@+id/imageView15" />
+
+    <!-- Qibla -->
+    <ImageView
+        android:id="@+id/imageView16"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toEndOf="@+id/imageView15"
+        app:layout_constraintEnd_toStartOf="@+id/imageView17"
+        app:srcCompat="@drawable/qiba" />
+
+    <TextView
+        android:id="@+id/textView11"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Qibla"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView16"
+        app:layout_constraintStart_toStartOf="@+id/imageView16"
+        app:layout_constraintEnd_toEndOf="@+id/imageView16" />
+
+    <!-- Location -->
+    <ImageView
+        android:id="@+id/imageView17"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toEndOf="@+id/imageView16"
+        app:layout_constraintEnd_toStartOf="@+id/imageView19"
+        app:srcCompat="@drawable/location" />
+
+    <TextView
+        android:id="@+id/textView12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Location"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView17"
+        app:layout_constraintStart_toStartOf="@+id/imageView17"
+        app:layout_constraintEnd_toEndOf="@+id/imageView17" />
+
+    <!-- FAQ -->
+    <ImageView
+        android:id="@+id/imageView19"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toEndOf="@+id/imageView17"
+        app:layout_constraintEnd_toStartOf="@+id/imageView18"
+        app:srcCompat="@drawable/faq" />
+
+    <TextView
+        android:id="@+id/textView13"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/faaq"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView19"
+        app:layout_constraintStart_toStartOf="@+id/imageView19"
+        app:layout_constraintEnd_toEndOf="@+id/imageView19" />
+
+    <!-- Whatsapp 2 -->
+    <ImageView
+        android:id="@+id/imageView18"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toEndOf="@+id/imageView19"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:srcCompat="@drawable/whatsapp" />
+
+    <TextView
+        android:id="@+id/textView14"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Whatsapp_text"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView18"
+        app:layout_constraintStart_toStartOf="@+id/imageView18"
+        app:layout_constraintEnd_toEndOf="@+id/imageView18" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

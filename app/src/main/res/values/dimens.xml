@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="small_text_size">10sp</dimen>
+    <dimen name="inset_zero">0sp</dimen>
+    <dimen name="small_corner_radius">6sp</dimen>
+    <dimen name="cornerrad">8sp</dimen>
+    <dimen name="stroke">1dp</dimen>
+    <dimen name="small_icon_width">35dp</dimen>
+    <dimen name="small_icon_height">35dp</dimen>
+    <dimen name="small_padding">20sp</dimen>
+    <dimen name="twenty_text_suze">18sp</dimen>
+    <dimen name="icons_width_height">110dp</dimen>
+</resources>

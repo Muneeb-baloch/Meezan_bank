@@ -1,0 +1,17 @@
+<resources>
+
+    <!-- Your App Theme -->
+    <style name="Theme.MeezanBank" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#271a36</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+    </style>
+
+    <!-- Custom Button Style -->
+    <style name="CustomButtonStyle">
+
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+
+</resources>

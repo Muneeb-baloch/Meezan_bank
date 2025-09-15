@@ -1,0 +1,17 @@
+<resources>
+
+    <!-- Base app theme -->
+    <style name="Base.Theme.Meezan_bank" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <!-- Main app theme -->
+    <style name="Theme.Meezan_bank" parent="Base.Theme.Meezan_bank" />
+
+    <!-- Splash screen theme -->
+<!--    <style name="Theme.App.SplashScreen" parent="Theme.SplashScreen">-->
+<!--        <item name="windowSplashScreenBackground">@drawable/main_image</item>-->
+
+<!--        <item name="postSplashScreenTheme">@style/Theme.Meezan_bank</item>-->
+<!--        <item name="windowSplashScreenAnimationDuration">2000</item>-->
+<!--    </style>-->
+
+</resources>

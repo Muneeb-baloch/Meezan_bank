@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LoginScreen">
+
+
+    <ImageView
+        android:id="@+id/face_id_iamge"
+        android:layout_width="440dp"
+        android:layout_height="765dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/main_image"
+        android:tintMode="src_over"
+        app:tint="#80000000"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="0dp" />
+
+    <Button
+        android:id="@+id/quick_balance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/quick_balane"
+        android:textColorHighlight="@color/button_color"
+        android:textColorHint="@color/backgroun_button_color"
+        android:textColorLink="@color/backgroun_button_color"
+        android:textSize="@dimen/small_text_size"
+        app:cornerRadius="@dimen/small_corner_radius"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.947"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.239"
+        app:strokeColor="@color/white"
+        app:strokeWidth="@dimen/stroke" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="30dp"
+        android:text="@string/forgot_username"
+        android:textColor="@color/yellow"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/rememberusername"
+        app:layout_constraintTop_toBottomOf="@+id/username" />
+
+    <EditText
+        android:id="@+id/username"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="196dp"
+        android:layout_marginEnd="25dp"
+        android:ems="10"
+        android:hint="@string/username"
+        android:inputType="text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="25dp"
+        android:ems="10"
+        android:hint="@string/password"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/username">
+
+    </EditText>
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="123dp"
+        android:layout_height="92dp"
+        app:layout_constraintBottom_toTopOf="@+id/username"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.736"
+        app:srcCompat="@drawable/meezan_bank_logo" />
+
+
+    <CheckBox
+        android:id="@+id/rememberusername"
+        android:layout_width="214dp"
+        android:layout_height="18dp"
+        android:layout_marginStart="32dp"
+        android:includeFontPadding="false"
+        android:paddingTop="-5sp"
+        android:text="@string/remember_username"
+        android:textColor="@color/yellow"
+        app:layout_constraintEnd_toStartOf="@+id/textView"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/username" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="30dp"
+        android:text="@string/forgot_password"
+        android:textColor="@color/yellow"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/password" />
+
+    <Button
+        android:id="@+id/Login_button"
+        android:layout_width="wrap_content"
+        android:layout_height="38dp"
+        android:layout_marginTop="60dp"
+        android:text="@string/Login"
+        android:textSize="@dimen/small_text_size"
+        app:cornerRadius="@dimen/small_corner_radius"
+        app:layout_constraintEnd_toStartOf="@+id/Register_button"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/password"
+        app:strokeColor="@color/white"
+        app:strokeWidth="@dimen/stroke" />
+
+    <Button
+        android:id="@+id/Register_button"
+        android:layout_width="wrap_content"
+        android:layout_height="38dp"
+        android:layout_marginStart="20dp"
+        android:text="@string/Register"
+        android:textSize="@dimen/small_text_size"
+        app:cornerRadius="@dimen/small_corner_radius"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/Login_button"
+        app:layout_constraintTop_toTopOf="@+id/Login_button"
+        app:strokeColor="@color/white"
+        app:strokeWidth="@dimen/stroke" />
+
+
+<!--bottn-->
+    <!-- Background container (white rectangle behind icons) -->
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:layout_marginBottom="4dp"
+        android:background="@drawable/rectangle"
+        android:visibility="visible"
+        app:layout_constraintTop_toBottomOf="@+id/face_id_iamge"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <!-- Product -->
+    <ImageView
+        android:id="@+id/imageView13"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/imageView14"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:srcCompat="@drawable/product" />
+
+    <TextView
+        android:id="@+id/textView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/product"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView13"
+        app:layout_constraintStart_toStartOf="@+id/imageView13"
+        app:layout_constraintEnd_toEndOf="@+id/imageView13" />
+
+    <!-- Whatsapp -->
+    <ImageView
+        android:id="@+id/imageView14"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toEndOf="@+id/imageView13"
+        app:layout_constraintEnd_toStartOf="@+id/imageView15"
+        app:srcCompat="@drawable/whatsapp" />
+
+    <TextView
+        android:id="@+id/textView9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Whatsapp_text"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView14"
+        app:layout_constraintStart_toStartOf="@+id/imageView14"
+        app:layout_constraintEnd_toEndOf="@+id/imageView14" />
+
+    <!-- Discount -->
+    <ImageView
+        android:id="@+id/imageView15"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toEndOf="@+id/imageView14"
+        app:layout_constraintEnd_toStartOf="@+id/imageView16"
+        app:srcCompat="@drawable/percentage" />
+
+    <TextView
+        android:id="@+id/textView10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Discount"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView15"
+        app:layout_constraintStart_toStartOf="@+id/imageView15"
+        app:layout_constraintEnd_toEndOf="@+id/imageView15" />
+
+    <!-- Qibla -->
+    <ImageView
+        android:id="@+id/imageView16"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toEndOf="@+id/imageView15"
+        app:layout_constraintEnd_toStartOf="@+id/imageView17"
+        app:srcCompat="@drawable/qiba" />
+
+    <TextView
+        android:id="@+id/textView11"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Qibla"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView16"
+        app:layout_constraintStart_toStartOf="@+id/imageView16"
+        app:layout_constraintEnd_toEndOf="@+id/imageView16" />
+
+    <!-- Location -->
+    <ImageView
+        android:id="@+id/imageView17"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toEndOf="@+id/imageView16"
+        app:layout_constraintEnd_toStartOf="@+id/imageView19"
+        app:srcCompat="@drawable/location" />
+
+    <TextView
+        android:id="@+id/textView12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Location"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView17"
+        app:layout_constraintStart_toStartOf="@+id/imageView17"
+        app:layout_constraintEnd_toEndOf="@+id/imageView17" />
+
+    <!-- FAQ -->
+    <ImageView
+        android:id="@+id/imageView19"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toEndOf="@+id/imageView17"
+        app:layout_constraintEnd_toStartOf="@+id/imageView18"
+        app:srcCompat="@drawable/faq" />
+
+    <TextView
+        android:id="@+id/textView13"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/faaq"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView19"
+        app:layout_constraintStart_toStartOf="@+id/imageView19"
+        app:layout_constraintEnd_toEndOf="@+id/imageView19" />
+
+    <!-- Whatsapp 2 -->
+    <ImageView
+        android:id="@+id/imageView18"
+        android:layout_width="@dimen/small_icon_width"
+        android:layout_height="@dimen/small_icon_height"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toEndOf="@+id/imageView19"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:srcCompat="@drawable/whatsapp" />
+
+    <TextView
+        android:id="@+id/textView14"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Whatsapp_text"
+        android:textColor="@color/black"
+        android:textSize="@dimen/small_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/imageView18"
+        app:layout_constraintStart_toStartOf="@+id/imageView18"
+        app:layout_constraintEnd_toEndOf="@+id/imageView18" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
